@@ -1,1 +1,3 @@
-Welcome to the BBS3-leaguesheet wiki!
+The Blood Bowl League Sheet (Season 3) is a Google Sheet that helps you run a Blood Bowl League using the Season 3 Rules (released November 2025).
+
+This documentation will guide you through setting up the League Sheet to use yourself, explain how to set up the league, and how you and other league members and add and manage their rosters.
