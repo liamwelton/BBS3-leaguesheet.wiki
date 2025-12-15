@@ -4,11 +4,34 @@ In order to use the **Blood Bowl League Sheet**, you will need:
 * A [Google Account](https://accounts.google.com/) with access to GDrive
 
 # Copying the spreadsheet
-1. Open the master sheet found here: [[https://docs.google.com/spreadsheets/d/1bTZXUzhivsFwam5YYH20NaRYJH4Aa6mL9wcRlrsjs0c/edit?usp=sharing]]
-2. Go to *File > Make a copy*
+Open the master sheet found here: [[https://docs.google.com/spreadsheets/d/1bTZXUzhivsFwam5YYH20NaRYJH4Aa6mL9wcRlrsjs0c/edit?usp=sharing]].
+
+Next, go to *File > Make a copy*. You will be prompted to confirm where you want to copy the sheet to, as well as confirming that you are happy to copy across the associated Form and Scripts. Choose a copy location and confirm.
 
 ![Screenshot of the copy document confirmation](https://github.com/liamwelton/BBS3-leaguesheet/blob/main/Images/Setup/setup-step1.png?raw=true)
 
-# Set Up Form
+## Making your sheet accessible to others
 
-More info on the form
+In order to allow others to edit your sheet, you need to update the sharing settings. 
+
+Go to Sharing > something something.
+
+From this point onwards you are able to start using the sheet.
+
+# Connecting the Form to the sheet
+
+Adding new players & their teams to the league can be a slightly fiddly process. To make this easier, a separate form is available to allow players to submit new teams. 
+
+In order to get this working, you need to enable a Trigger each time the form is submitted. 
+
+First, go to Extensions > App Scripts. 
+
+Next, open the Triggers section from the side panel. 
+
+Add a Trigger.
+
+The dialogue will ask you which function you wish to use. Select Submit form and set the Trigger to be On Form Submitted. 
+
+You can set up notifications about errors to be as frequent as you like. 
+
+Once you hit save, you need to authorize the script. Because this is a local script, you will need to manually authorise it by going to Advanced > next bit. 
