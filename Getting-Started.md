@@ -5,3 +5,5 @@ https://docs.google.com/spreadsheets/d/1bTZXUzhivsFwam5YYH20NaRYJH4Aa6mL9wcRlrsj
 Duplicate spreadsheet
 
 ![Screenshot of the copy document confirmation](https://github.com/liamwelton/BBS3-leaguesheet/blob/main/Images/Setup/setup-step1.png?raw=true)
+
+---
