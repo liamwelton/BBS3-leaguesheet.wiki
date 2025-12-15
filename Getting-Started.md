@@ -18,7 +18,7 @@ Go to Sharing > something something.
 
 From this point onwards you are able to start using the sheet.
 
-# Connecting the form to the sheet
+# Connecting the form to your sheet
 
 Adding new players & their teams to the league can be a slightly fiddly process. To make this easier, a separate form is available to allow players to submit new teams. 
 
