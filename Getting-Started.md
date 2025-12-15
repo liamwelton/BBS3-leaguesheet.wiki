@@ -1,6 +1,6 @@
 # Prerequisites
 In order to use the **Blood Bowl League Sheet**, you will need:
-* A copy of the Blood Bowl Season 3 Rulebook (the rules are not contained within the sheet itself)
+* A copy of the [Blood Bowl Season 3 Rulebook](https://www.warhammer.com/en-GB/blood-bowl-lp) (the rules are not contained within the sheet itself)
 * A [Google Account](https://accounts.google.com/) with access to GDrive
 
 # Copying the spreadsheet
