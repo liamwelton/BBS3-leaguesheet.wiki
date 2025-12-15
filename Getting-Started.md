@@ -1,8 +1,12 @@
-Welcome to the BBS3-leaguesheet wiki!
+# Prerequisites
+In order to use the **Blood Bowl League Sheet**, you will need:
+* A copy of the Blood Bowl Season 3 Rulebook (the rules are not contained within the sheet itself)
+* A [Google Account](https://accounts.google.com/) with access to GDrive
 
-https://docs.google.com/spreadsheets/d/1bTZXUzhivsFwam5YYH20NaRYJH4Aa6mL9wcRlrsjs0c/edit?usp=sharing
+# Creating your spreadsheet
 
-# Duplicate spreadsheet
+In order to create your own copy of the form:
+1. Open the master sheet: [[https://docs.google.com/spreadsheets/d/1bTZXUzhivsFwam5YYH20NaRYJH4Aa6mL9wcRlrsjs0c/edit?usp=sharing]]
 
 ![Screenshot of the copy document confirmation](https://github.com/liamwelton/BBS3-leaguesheet/blob/main/Images/Setup/setup-step1.png?raw=true)
 
