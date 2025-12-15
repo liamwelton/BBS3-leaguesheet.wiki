@@ -35,3 +35,5 @@ The dialogue will ask you which function you wish to use. Select Submit form and
 You can set up notifications about errors to be as frequent as you like. 
 
 Once you hit save, you need to authorize the script. Because this is a local script, you will need to manually authorise it by going to Advanced > next bit. 
+
+This will now enable people to submit new teams to your sheet using the form. 
