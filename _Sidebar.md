@@ -1,9 +1,9 @@
 
 ### Getting Started
 * [Getting Started](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Getting-Started)
- * [Prerequisites](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Getting-Started#prerequisites)
- * Copying sheet
- * Setting up form
+  * [Prerequisites](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Getting-Started#prerequisites)
+  * Copying sheet
+  * Setting up form
 ### Running A League
 * [Managing Teams](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Teams)
 * [Adding Match Results](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Adding-Match-Results)
