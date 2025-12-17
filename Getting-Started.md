@@ -29,11 +29,13 @@ In order to get this working, you need to enable a Trigger each time the form is
 First, go to Extensions > App Script. 
 
 Next, open the Triggers section from the side panel. 
+
 ![Screenshot of the Sidebar in the App Script interface](https://github.com/liamwelton/BBS3-leaguesheet/blob/main/Images/Setup/setup-step3.png?raw=true)
 
 At the bottom right of the page, click the _Add Trigger_ button.
 
 The dialogue will ask you which function you wish to use. Select 'SubmitForm' and set the event type to 'On form submit'. You can set up notifications about errors to be as frequent as you like. 
+
 ![Screenshot of the Add Trigger dialogue](https://github.com/liamwelton/BBS3-leaguesheet/blob/main/Images/Setup/setup-step4.png?raw=true)
 
 Once you hit save, you need to authorize the script. Because this is a local script, you will need to manually authorise it by going to Advanced > next bit. 
