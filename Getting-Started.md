@@ -28,8 +28,6 @@ In order to get this working, you need to add some code to your sheet, then enab
 
 First, go to Extensions > App Script. 
 
-Now, copy and paste the code into _Code.gs_: [[https://github.com/liamwelton/BBS3-leaguesheet/blob/main/Code/Code.gs]]
-
 Next, open the Triggers section from the side panel. 
 
 ![Screenshot of the Sidebar in the App Script interface](https://github.com/liamwelton/BBS3-leaguesheet/blob/main/Images/Setup/setup-step3.png?raw=true)
