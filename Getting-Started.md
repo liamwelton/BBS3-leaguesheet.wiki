@@ -36,7 +36,7 @@ Next, open the Triggers section from the side panel.
 
 At the bottom right of the page, click the _Add Trigger_ button.
 
-The dialogue will ask you which function you wish to use. Select 'SubmitForm' and set the event type to 'On form submit'. You can set up notifications about errors to be as frequent as you like. 
+The dialogue will ask you which function you wish to use. Select 'SubmitForm' and set the event type to 'On form submit'. You can set up notifications about errors to be as frequent as you like. A copy of the script you are executing [can be found here](https://github.com/liamwelton/BBS3-leaguesheet/blob/main/Code/Code.gs).
 
 ![Screenshot of the Add Trigger dialogue](https://github.com/liamwelton/BBS3-leaguesheet/blob/main/Images/Setup/setup-step4.png?raw=true)
 
