@@ -16,9 +16,15 @@ All of the management of individual Teams takes place on their dedicated **Team 
 Individual players' status and advancement can be modified within the Team Roster. The following sections detail the specifics of how to manage these.
 
 **Properties (✏️ manually filled ⚙️ auto-filled)**
-* ✏️ Player Name: what your player is called
-* ✏️ Position: what positional the player is.(Note: Journeymen linemen are identical to regular linemen aside from having Loner 4+. Use this for tracking Journeymen taken during the inducements sequence of match setup). 
-* ✏️ Status: the current status of a player. Any status other than Active will result in the player not contributing to the Team Value.
+* **⚙️ #:** the number of the player.
+* **✏️ Player Name:** what the player is called.
+* **✏️ Position:** what type of **Positional **the player is.
+* **✏️ Status:** the current status of a player:
+  * **Active:** currently an active member of the team and contributing towards the **Current Team Value (CTV)**.
+  * **Missing Next Game:** the player will not be taking part in the next game and is not contributing towards the **Current Team Value (CTV)**.
+  * **Temporarily Retired:** the player is temporarily retired and may return, but is not contributing towards the **Current Team Value (CTV)**.
+  * **Dead:** pretty self-explanatory.
+  * **Journeyman:** this player is a Journeyman, and automatically gains the **Loner (4+) Trait**. 
 * ⚙️ Max Hires: how many of this positional you can have on your team.
 * ⚙️ Hire Cost: the base cost of hiring this positional.
 * ⚙️ Stats and skills: the stats and skills of this positional.
