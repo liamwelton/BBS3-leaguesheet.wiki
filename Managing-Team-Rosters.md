@@ -1,14 +1,21 @@
 # Team Rosters
-All of the management of your team takes place on your individual Team Roster tab. This will be a duplicated version of the Team Roster (Copy Me!) tab.
+All of the management of individual Teams takes place on their dedicated **Team Roster** sheet. It is worth noting that this does _NOT_ include a reference to all expenditure, winnings etc. It is instead a snapshot of the Team's current state and Team Value.
 
-Details of individual bits at top of sheet.
-
-Note about how this isn't a financial sheet etc.
+**At the top of the sheet are some general properties of the team (✏️manually filled ⚙️auto-filled)**
+* **✏️ Name:** the Team from the **🤼 Team List** this **Team Roster** relates to.
+* **⚙️ Team:** the Team Type of this Team.
+* **⚙️ Coach:** the name of this team's Coach.
+* **⚙️ Tier:** the official Tier of this Team Type.
+* **⚙️ Redrafted:** whether or not this Team has been Redrafted.
+* **⚙️ League:** the League this Team plays for (this determines access to specific rules, **Inducements**, and **Star players**).
+* **⚙️ Special Rules:** any Special Rules associated with this Team Type (this determines access to specific rules and **Inducements**).
+* **✏️ Captain:** which Player is the Captain for this team (note: requires at least 1 Player name to be entered to select, and only available to a small subset of Team Types).
+* **✏️ Dedicated Fans:** how many Dedicated Fans this Team has.
 
 # Player Management
 Individual players' status and advancement can be modified within the Team Roster. The following sections detail the specifics of how to manage these.
 
-**Properties (✏️manually filled ⚙️auto-filled)**
+**Properties (✏️ manually filled ⚙️ auto-filled)**
 * ✏️ Player Name: what your player is called
 * ✏️ Position: what positional the player is.(Note: Journeymen linemen are identical to regular linemen aside from having Loner 4+. Use this for tracking Journeymen taken during the inducements sequence of match setup). 
 * ✏️ Status: the current status of a player. Any status other than Active will result in the player not contributing to the Team Value.
