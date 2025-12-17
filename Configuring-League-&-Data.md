@@ -1,5 +1,6 @@
 # Spreadsheet structure
 hidden tabs, data types, calc sheet etc
+hidden cells on roster and team sheets
 
 # League Setup
 This tab contains a series of tables that allow you to set the values of league points and tiebreak scores that helps determine the ranking of the league.
