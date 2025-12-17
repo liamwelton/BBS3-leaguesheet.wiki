@@ -14,6 +14,7 @@
   * [Adding Star players](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#adding-star-players)
   * [Modifying Team Goods](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#modifying-team-goods)
   * [Adding Inducements](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#adding-inducements)
+  * [Calculating Team Value](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#calculating-team-value)
   * [Adjusting the Treasury](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#adjusting-the-treasury)
 * [Adding Match Results](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Adding-Match-Results)
 * [League Table](https://github.com/liamwelton/BBS3-leaguesheet/wiki/League-Table)
