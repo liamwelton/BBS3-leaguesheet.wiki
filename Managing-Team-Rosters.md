@@ -38,28 +38,54 @@ Individual players' status and advancement can be modified within the Team Roste
 * **⚙️ CTV Cost:** how much this player is currently contributing to your **Current Team Value CTV**, factoring in deaths, games missed, retirement etc.
 
 ## Advancing players
-SPP stuff etc etc 
+Players advance through **SPP (Star Player Points)**, which allows them to take on **Advancements **in the form of **Skills **or improvements to their **Stats**.
 
-**SPP (Star Player Points) Gained (✏️manually filled ⚙️auto-filled)**
-* ✏️ CMP: how many Completions this player has managed to achieve.
-* ✏️ DEF: how many Deflections this player has managed to achieve.
-* ✏️ CAS: how many Casualties this player has inflicted.
-* ✏️ TD: how many Touchdowns this player has scored.
-* ✏️ MVP: how many times this player has won MVP.
-* ✏️ PTN: how many times this player has been the recipient of a Prayer To Nuffle.
-* ⚙️ Total SPP: the lifetime amount of SPP gained for this player.
-* ⚙️ Unspent SPP: how much SPP this player has left to spend, based on advancements taken.
+*SPP Gained is a record of actions that players have done and their total/unspent SPP (✏️manually filled ⚙️auto-filled)**
+* **✏️ CMP:** how many **Passes** this player has completed.
+* **✏️ INT:** how many **Intercepts** this player has managed to achieve.
+* **✏️ CAS:** how many **Casualties** this player has inflicted.
+* **✏️ TD:** how many **Touchdowns **this player has scored.
+* **✏️ MVP:** how many times this player has won **MVP (Most valuable Player)**.
+* **✏️ PTN:** how much additional **SPP **this player has gained as a result of **Prayers To Nuffle**.
+* **⚙️ Total SPP:** the lifetime amount of **SPP** gained for this player.
+* **⚙️ Unspent SPP:** how much **SPP **this player has left to spend, based on advancements taken.
 
-These 6 fields allow you to pick advancements. Selecting these will affect your player’s Team Value contribution and Unspent SPP.
+The Advancement Choices allow players to pick specific advancements they want to spend their **SPP **on. Selecting these will affect your player’s **Team Value** contribution and **Unspent SPP**.
 
-You can select one of the following options for each of the Advancements:
+**Properties (✏️manually filled ⚙️auto-filled)**
 * Random/Chosen Primary: pick a random or chosen primary skill. The skill must then be selected in the Advancement Results.
 * Random/Chosen Secondary: pick a random or chosen secondary skill. The skill must then be selected in the Advancement Results.
 * Stat Improvement: pick a random or chosen primary skill. The stat increase will then be automatically recorded in the Advancement Results.
 
 **Advancement Choices (✏️manually filled ⚙️auto-filled)**
-* ✏️ Additional Skills: the skills the player has gained through Advancements. You can select multiple skills. (Note: this does NOT limit what skills you assign based on the player, cross-reference the rules to determine if a skill is available to your player or not).
-* ⚙️ Stat increases: how much each of your player’s stats has been increased by.
+* **⚙️ Primary Skills:** the skills this player **Primarily **has access to (**A**gility, **D**evious, **G**eneral, **M**utation, **P**assing, **S**trength).
+* **⚙️ Secondary Skills:** the skills this player **Secondarily **has access to (**A**gility, **D**evious, **G**eneral, **M**utation, **P**assing, **S**trength).
+* **✏️ Advancement 1:** the first **Advancement** this player has taken.
+* **✏️ Advancement 2:** the second **Advancement** this player has taken.
+* **✏️ Advancement 3:** the third **Advancement** this player has taken.
+* **✏️ Advancement 4:** the fourth **Advancement** this player has taken.
+* **✏️ Advancement 5:** the fifth **Advancement** this player has taken.
+* **✏️ Advancement 6:** the sixth **Advancement** this player has taken.
+
+The player can pick from one of the following **Advancements**:
+* **Random Primary:** add a randomly selected **Primary Skill** to the player.
+* **Chosen Primary:** add a specific **Primary Skill** to the player.
+* **Chosen Secondary:** add a specific **Secondary Skill** to the player.
+* **Improve AV:** improve the player's **Armour Value** by +1;
+* **Improve MA:** improve the player's **Movement Allowance** by +1;
+* **Improve PA:** improve the player's **Passing** by +1;
+* **Improve AG:** improve the player's **Agility** by +1;
+* **Improve ST:** improve the player's **Strength** by +1;
+
+The Advancement Results section shows the improvements the player has gained as a result of their advancements.
+
+**Advancement Results(✏️manually filled ⚙️auto-filled)**
+* **✏️ Additional Skills:** all the **Skills **this player has gained as a result of **Advancement**. This is a multiple select dropdown list, allowing you to pick multiple **Skills**.
+* **⚙️ MA:** the amount the player's **Movement Allowance** has been increased by.
+* **⚙️ ST:** the amount the player's **Strength** has been increased by.
+* **⚙️ AG:** the amount the player's **Agility** has been increased by.
+* **⚙️ PA:** the amount the player's **Passing** has been increased by.
+* **⚙️ AV:** the amount the player's **Armour Value** has been increased by.
 
 ## Recording player Injuries
 These 6 fields allow you to pick advancements. Selecting these will affect your player’s Team Value contribution and Unspent SPP.
