@@ -3,6 +3,8 @@ All of the management of your team takes place on your individual Team Roster ta
 
 Details of individual bits at top of sheet.
 
+Note about how this isn't a financial sheet etc.
+
 # Player Management
 Individual players' status and advancement can be modified within the Team Roster. The following sections detail the specifics of how to manage these.
 
