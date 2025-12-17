@@ -72,10 +72,9 @@ The player can pick from one of the following **Advancements**:
 * **Improve AG:** improve the player's **Agility** by +1;
 * **Improve AV:** improve the player's **Armour Value** by +1;
 
-
 The Advancement Results section shows the improvements the player has gained as a result of their advancements.
 
-**Advancement Results(✏️manually filled ⚙️auto-filled)**
+**Advancement Results (✏️manually filled ⚙️auto-filled)**
 * **✏️ Additional Skills:** all the **Skills **this player has gained as a result of **Advancement**. This is a multiple select dropdown list, allowing you to pick multiple **Skills**.
 * **⚙️ MA:** the amount the player's **Movement Allowance** has been increased by.
 * **⚙️ ST:** the amount the player's **Strength** has been increased by.
@@ -84,14 +83,23 @@ The Advancement Results section shows the improvements the player has gained as 
 * **⚙️ AV:** the amount the player's **Armour Value** has been increased by.
 
 ## Recording player Injuries
-These 6 fields allow you to pick advancements. Selecting these will affect your player’s Team Value contribution and Unspent SPP.
+You are able to record **Injuries **the player has sustained and any **Hatreds **they have gained throughout the season.
 
-You can select one of the following options for each of the Advancements:
-* Niggles: how many Niggling Injuries your player has sustained. 
-* Stat Reductions: how much each of your player’s stats has been reduced by due to Injuries Sustained.
+**Properties (✏️ manually filled ⚙️ auto-filled)**
+* **✏️ Niggles:** how many *Niggling Injuries** the player has sustained.
+* **✏️ Knee:** how many *Smashed Knees** the player has sustained (reduces their **Movement Allowance** by -1 for each).
+* **✏️ Shoulder:** how many *Dislocated Shoulders** the player has sustained (reduces their **Strength** by -1 for each).
+* **✏️ Neck:** how many *Neck Injuries** the player has sustained (reduces their **Agility** by -1 for each).
+* **✏️ Arm:** how many *Broken Arms** the player has sustained (reduces their **Passing** by -1 for each).
+* **✏️ Head:** how many *Head Injuries** the player has sustained (reduces their **Armour Value** by -1 for each).
+* **✏️ Hatreds:** how many *Hatreds** the player has gained as the result of **Casualties**. This is a multiple select dropdown list, allowing you to pick multiple **Keywords**.
 
 ## Player Redraft Cost
-This table will display how much it would cost you to redraft this player based on how many seasons they have participated in.
+This section display how much it would cost you to redraft this player based on how many seasons they have participated in and their current **TV**.
+
+**Properties (✏️ manually filled ⚙️ auto-filled)**
+* **✏️ # Seasons:** how many seasons they have played for your team.
+* **⚙️ Cost:** how much it would cost to redraft this player.
 
 ## Removing Players
 If you wish to Retire players, you are able to do so by changing their Status on the sheet. However, if you which to remove a player entirely, select and clear the following columns on the sheet:
