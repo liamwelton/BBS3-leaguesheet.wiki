@@ -10,3 +10,18 @@ All properties should be reasonably self-explanatory, but if in any doubt just l
 This contains rule data related to:
 * Team Goods costings
 * SPP earnings for various activities
+
+# Team Data
+This tab contains data related to the teams in Blood Bowl and their various rules.
+
+# Positionals Data
+This tab contains data about the positionals of each team. It is possible to add and amend positionals from this tab. (Note: if adding data, be sure to add it to the MIDDLE of the table, to prevent queries of this tab breaking).
+
+# Star Player Data
+This tab contains data about the star players. It is possible to add and amend star players from this tab. (Note: if adding data, be sure to add it to the MIDDLE of the table, to prevent queries of this tab breaking).
+
+# Skills & Traits Data
+This tab contains data about the skills available to players, as well as the associated advancement costs. It is possible to add and amend skills from this tab. (Note: if adding data, be sure to add it to the MIDDLE of the table, to prevent queries of this tab breaking).
+
+# Inducements Data
+
