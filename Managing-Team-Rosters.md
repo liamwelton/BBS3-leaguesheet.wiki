@@ -1,7 +1,7 @@
 # Team Rosters
 All of the management of individual Teams takes place on their dedicated **Team Roster** sheet. It is worth noting that this does _NOT_ include a reference to all expenditure, winnings etc. It is instead a snapshot of the Team's current state and Team Value.
 
-**At the top of the sheet are some general properties of the team** (✏️manually filled ⚙️auto-filled)
+**At the top of the sheet are some general properties of the team (✏️manually filled ⚙️auto-filled)**
 * **✏️ Name:** the Team from the **🤼 Team List** this **Team Roster** relates to.
 * **⚙️ Team:** the Team Type of this Team.
 * **⚙️ Coach:** the name of this team's Coach.
