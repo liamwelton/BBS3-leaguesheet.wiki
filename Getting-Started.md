@@ -28,9 +28,7 @@ In order to get this working, you need to add some code to your sheet, then enab
 
 First, go to Extensions > App Script. 
 
-Now, copy and paste the code into _Code.gs_:
-
-``
+Now, copy and paste the code into _Code.gs_: [[https://github.com/liamwelton/BBS3-leaguesheet/blob/main/Code/Code.gs]]
 
 Next, open the Triggers section from the side panel. 
 
@@ -42,6 +40,6 @@ The dialogue will ask you which function you wish to use. Select 'SubmitForm' an
 
 ![Screenshot of the Add Trigger dialogue](https://github.com/liamwelton/BBS3-leaguesheet/blob/main/Images/Setup/setup-step4.png?raw=true)
 
-Once you hit save, you need to authorize the script. Because this is a local script, you will need to manually authorise it by going to Advanced > next bit. 
+Once you hit save, you need to authorize the script. Because this is an unverified script, you will need to manually authorise it by going to 1) Show Advanced, then 2) Go to Blood Bowl League Sheet(unsafe).
 
-This will now enable people to submit new teams to your sheet using the form. 
+This will now enable people to submit new teams to your sheet using the form and automatically add their teams/rosters to the sheet.
