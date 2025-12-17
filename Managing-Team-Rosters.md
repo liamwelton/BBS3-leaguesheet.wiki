@@ -1,5 +1,3 @@
-
-## Managing a Team Roster
 All of the management of your team takes place on your individual Team Roster tab. This will be a duplicated version of the Team Roster (Copy Me!) tab.
 
 ### Player Management
