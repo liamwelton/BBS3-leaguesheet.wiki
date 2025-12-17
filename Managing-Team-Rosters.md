@@ -17,7 +17,7 @@ Individual players' status and advancement can be modified within the Team Roste
 * ⚙️ Advancement categories: what skills the player has access to.
 * ⚙️ CTV (Current Team Value) Cost: how much this player is currently contributing to your TV, factoring in deaths, games missed, retirement etc.
 
-### Advancement
+## Advancement
 SPP stuff etc etc 
 
 **SPP (Star Player Points) Gained (✏️manually filled ⚙️auto-filled)**
@@ -53,8 +53,6 @@ This table will display how much it would cost you to redraft this player based 
 
 # Star Players
 You may select a Star Player that will join your team from the dropdowns available. All their stats and skills will be displayed accordingly, and your CTV will be updated. (NOTE: you can only take 2 Star Players. Three columns have been added due to the fact that some Star Players are actually two distinct players in a package, so 3 rows have been added to accommodate this).
-
-
 
 # Team Goods
 The Team Goods and Inducements tables allow you to record permanent and temporary advancements you have made to your team. Simply fill out the tables based on choices you have made. The total Current Team Value will be updated based on your entries.
