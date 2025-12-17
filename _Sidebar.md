@@ -6,7 +6,8 @@
 
 ### Running a League
 * [Managing Teams](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Teams)
-  * [Adding a Team](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Teams#adding-teams)
+  * [Adding Teams](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Teams#adding-teams)
+  * [Deleting Teams](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Teams#deleting-teams)
 * [Managing Team Rosters](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters)
   * [Team Rosters](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#team-rosters)
   * [Player Management](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#player-management)
