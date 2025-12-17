@@ -7,8 +7,14 @@ The **🤼 Team List** tab has each team taking part in your league. Entering th
 write content
 
 ## Adding Teams manually
+In order to add a Team directly to the **🤼 Team List**, click on the associated tab and enter data into the first empty row.
+
+### Properties (✏️manually filled ⚙️auto-filled)
 1. Click on the **🤼 Team List** tab.
-2. Enter your team’s name in one of the empty rows, pick your team from the dropdown, and enter your own name in the coach column.
+2. Enter the team name of the team into the **Name** column.
+3. Select of of the available Team Types in the **Team** column.
+4. Enter the Coach name in the **Coach** column.
+5. Select  ick your team from the dropdown, and enter your own name in the coach column.
 3. Duplicate the Team Roster (Copy Me!) tab and rename it (an abbreviation of  your team’s full name is useful to stop the tabs getting too huge).
 4. Click on your newly created Team Tab.
 5. Select your team from the dropdown at the top of the sheet; this will allow you to select the correct positionals and star players for your team.
