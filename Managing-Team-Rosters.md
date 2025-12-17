@@ -50,12 +50,7 @@ Players advance through **SPP (Star Player Points)**, which allows them to take 
 * **⚙️ Total SPP:** the lifetime amount of **SPP** gained for this player.
 * **⚙️ Unspent SPP:** how much **SPP **this player has left to spend, based on advancements taken.
 
-The Advancement Choices allow players to pick specific advancements they want to spend their **SPP **on. Selecting these will affect your player’s **Team Value** contribution and **Unspent SPP**.
-
-**Properties (✏️manually filled ⚙️auto-filled)**
-* Random/Chosen Primary: pick a random or chosen primary skill. The skill must then be selected in the Advancement Results.
-* Random/Chosen Secondary: pick a random or chosen secondary skill. The skill must then be selected in the Advancement Results.
-* Stat Improvement: pick a random or chosen primary skill. The stat increase will then be automatically recorded in the Advancement Results.
+The Advancement Choices allow players to pick specific advancements they want to spend their **SPP ** on. Selecting these will affect your player’s **Team Value** contribution and **Unspent SPP**.
 
 **Advancement Choices (✏️manually filled ⚙️auto-filled)**
 * **⚙️ Primary Skills:** the skills this player **Primarily **has access to (**A**gility, **D**evious, **G**eneral, **M**utation, **P**assing, **S**trength).
@@ -71,11 +66,12 @@ The player can pick from one of the following **Advancements**:
 * **Random Primary:** add a randomly selected **Primary Skill** to the player.
 * **Chosen Primary:** add a specific **Primary Skill** to the player.
 * **Chosen Secondary:** add a specific **Secondary Skill** to the player.
-* **Improve AV:** improve the player's **Armour Value** by +1;
 * **Improve MA:** improve the player's **Movement Allowance** by +1;
+* **Improve ST:** improve the player's **Strength** by +1;
 * **Improve PA:** improve the player's **Passing** by +1;
 * **Improve AG:** improve the player's **Agility** by +1;
-* **Improve ST:** improve the player's **Strength** by +1;
+* **Improve AV:** improve the player's **Armour Value** by +1;
+
 
 The Advancement Results section shows the improvements the player has gained as a result of their advancements.
 
