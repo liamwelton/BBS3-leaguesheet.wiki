@@ -16,6 +16,7 @@
   * [Inducements](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#team-goods)
   * [Treasury](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#treasury)
 * [Adding Match Results](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Adding-Match-Results)
+* [League Table](https://github.com/liamwelton/BBS3-leaguesheet/wiki/League-Table)
 
 ### Configuring League & Data
 * [Spreadsheet structure](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Configuring-League-&-Data#spreadsheet-structure)
