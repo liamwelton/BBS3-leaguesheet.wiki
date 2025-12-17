@@ -17,7 +17,7 @@ Individual players' status and advancement can be modified within the Team Roste
 * ⚙️ Advancement categories: what skills the player has access to.
 * ⚙️ CTV (Current Team Value) Cost: how much this player is currently contributing to your TV, factoring in deaths, games missed, retirement etc.
 
-## Advancement
+## Player Advancement
 SPP stuff etc etc 
 
 **SPP (Star Player Points) Gained (✏️manually filled ⚙️auto-filled)**
@@ -41,14 +41,14 @@ You can select one of the following options for each of the Advancements:
 * ✏️ Additional Skills: the skills the player has gained through Advancements. You can select multiple skills. (Note: this does NOT limit what skills you assign based on the player, cross-reference the rules to determine if a skill is available to your player or not).
 * ⚙️ Stat increases: how much each of your player’s stats has been increased by.
 
-## Injuries
+## Player Injuries
 These 6 fields allow you to pick advancements. Selecting these will affect your player’s Team Value contribution and Unspent SPP.
 
 You can select one of the following options for each of the Advancements:
 * Niggles: how many Niggling Injuries your player has sustained. 
 * Stat Reductions: how much each of your player’s stats has been reduced by due to Injuries Sustained.
 
-## Redraft Costs
+## Player Redraft Cost
 This table will display how much it would cost you to redraft this player based on how many seasons they have participated in.
 
 # Star Players
