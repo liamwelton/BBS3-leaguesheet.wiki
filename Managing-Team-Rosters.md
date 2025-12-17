@@ -12,7 +12,7 @@ All of the management of individual Teams takes place on their dedicated **Team 
 * **✏️ Captain:** which Player is the Captain for this team (note: requires at least 1 Player name to be entered to select, and only available to a small subset of Team Types).
 * **✏️ Dedicated Fans:** how many Dedicated Fans this Team has.
 
-# Player Management
+# Adding Players
 Individual players' status and advancement can be modified within the Team Roster. The following sections detail the specifics of how to manage these.
 
 **Properties (✏️ manually filled ⚙️ auto-filled)**
@@ -26,7 +26,7 @@ Individual players' status and advancement can be modified within the Team Roste
 * ⚙️ Advancement categories: what skills the player has access to.
 * ⚙️ CTV (Current Team Value) Cost: how much this player is currently contributing to your TV, factoring in deaths, games missed, retirement etc.
 
-## Player Advancement
+## Advancing players
 SPP stuff etc etc 
 
 **SPP (Star Player Points) Gained (✏️manually filled ⚙️auto-filled)**
@@ -50,7 +50,7 @@ You can select one of the following options for each of the Advancements:
 * ✏️ Additional Skills: the skills the player has gained through Advancements. You can select multiple skills. (Note: this does NOT limit what skills you assign based on the player, cross-reference the rules to determine if a skill is available to your player or not).
 * ⚙️ Stat increases: how much each of your player’s stats has been increased by.
 
-## Player Injuries
+## Recording player Injuries
 These 6 fields allow you to pick advancements. Selecting these will affect your player’s Team Value contribution and Unspent SPP.
 
 You can select one of the following options for each of the Advancements:
@@ -60,14 +60,14 @@ You can select one of the following options for each of the Advancements:
 ## Player Redraft Cost
 This table will display how much it would cost you to redraft this player based on how many seasons they have participated in.
 
-# Star Players
+# Adding Star Players
 You may select a Star Player that will join your team from the dropdowns available. All their stats and skills will be displayed accordingly, and your CTV will be updated. (NOTE: you can only take 2 Star Players. Three columns have been added due to the fact that some Star Players are actually two distinct players in a package, so 3 rows have been added to accommodate this).
 
-# Team Goods
+# Modifying Team Goods
 The Team Goods and Inducements tables allow you to record permanent and temporary advancements you have made to your team. Simply fill out the tables based on choices you have made. The total Current Team Value will be updated based on your entries.
 
-# Inducements
+# Adding Inducements
 Stuff about inducements
 
-# Treasury
+# Adjusting the Treasury
 The amount of GP you have at your disposal. This value is manually entered. (Note: eventually, I would like to find a way to make this automatic based on the Inducements per game etc, but right now the logistics of this are too complex).
