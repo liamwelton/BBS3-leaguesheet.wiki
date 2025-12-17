@@ -24,9 +24,13 @@ From this point onwards you are able to start using the sheet.
 
 Adding new players & their teams to the league can be a slightly fiddly process. To make this easier, a separate form is available to allow players to submit new teams. **This is an optional step, but highly recommended.**
 
-In order to get this working, you need to enable a Trigger each time the form is submitted. 
+In order to get this working, you need to add some code to your sheet, then enable a Trigger each time the form is submitted. 
 
 First, go to Extensions > App Script. 
+
+Now, copy and paste the code into _Code.gs_:
+
+``
 
 Next, open the Triggers section from the side panel. 
 
