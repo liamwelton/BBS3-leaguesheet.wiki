@@ -6,7 +6,7 @@ Details of individual bits at top of sheet.
 # Player Management
 Individual players' status and advancement can be modified within the Team Roster. The following sections detail the specifics of how to manage these.
 
-## Roster Table (✏️manually filled ⚙️auto-filled)
+**Properties (✏️manually filled ⚙️auto-filled)**
 ✏️ Player Name: what your player is called
 ✏️ Position: what positional the player is.(Note: Journeymen linemen are identical to regular linemen aside from having Loner 4+. Use this for tracking Journeymen taken during the inducements sequence of match setup). 
 ✏️ Status: the current status of a player. Any status other than Active will result in the player not contributing to the Team Value.
