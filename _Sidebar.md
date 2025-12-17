@@ -3,14 +3,24 @@
 * [Prerequisites](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Getting-Started#prerequisites)
 * [Copying the spreadsheet](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Getting-Started#copying-the-spreadsheet)
 * [Setting up form](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Getting-Started#setting-up-the-form)
+
 ### Running a League
 * [Managing Teams](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Teams)
   * [Adding a Team](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Teams#adding-teams)
 * [Managing Team Rosters](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters)
+  * [Team Rosters](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#team-rosters)
+  * [Player Management](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#player-management)
+  * [Star players](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#star-players)
+  * [Team Goods](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#team-goods)
+  * [Inducements](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#team-goods)
+  * [Treasury](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#treasury)
 * [Adding Match Results](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Adding-Match-Results)
+
 ### Configuring League & Data
 * [Spreadsheet structure](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Configuring-League-&-Data#spreadsheet-structure)
 * [League setup](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Configuring-League-&-Data#league-setup)
-* [General Data](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Configuring-League-&-Data#general-data)
+* [Modifying Data](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Configuring-League-&-Data#modifying-data)
+* [Calc Sheets](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Configuring-League-&-Data#calc-sheets)
+
 ### Known Issues
 * [Known Issues](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Known-Issues)
