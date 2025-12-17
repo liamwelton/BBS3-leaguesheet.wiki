@@ -17,7 +17,7 @@ Individual players' status and advancement can be modified within the Team Roste
 ⚙️ Advancement categories: what skills the player has access to.
 ⚙️ CTV (Current Team Value) Cost: how much this player is currently contributing to your TV, factoring in deaths, games missed, retirement etc.
 
-## Advancement Choices
+### Advancement Choices
 These 6 fields allow you to pick advancements. Selecting these will affect your player’s Team Value contribution and Unspent SPP.
 
 You can select one of the following options for each of the Advancements:
@@ -25,7 +25,7 @@ Random/Chosen Primary: pick a random or chosen primary skill. The skill must the
 Random/Chosen Secondary: pick a random or chosen secondary skill. The skill must then be selected in the Advancement Results.
 Stat Improvement: pick a random or chosen primary skill. The stat increase will then be automatically recorded in the Advancement Results.
 
-### Advancement Choices (✏️manually filled ⚙️auto-filled)
+**Advancement Choices (✏️manually filled ⚙️auto-filled)**
 ✏️ Additional Skills: the skills the player has gained through Advancements. You can select multiple skills. (Note: this does NOT limit what skills you assign based on the player, cross-reference the rules to determine if a skill is available to your player or not).
 ⚙️ Stat increases: how much each of your player’s stats has been increased by.
 
