@@ -40,6 +40,8 @@ The dialogue will ask you which function you wish to use. Select 'SubmitForm' an
 
 ![Screenshot of the Add Trigger dialogue](https://github.com/liamwelton/BBS3-leaguesheet/blob/main/Images/Setup/setup-step4.png?raw=true)
 
-Once you hit save, you need to authorize the script. Because this is an unverified script, you will need to manually authorise it by going to 1) Show Advanced, then 2) Go to Blood Bowl League Sheet(unsafe).
+Once you hit save, you need to authorize the script. Because this is an unverified script, you will need to manually authorise it by going to 1) Show Advanced, then 2) Go to Blood Bowl League Sheet(unsafe). Note: you may need to disable your pop-up blocker for this authorisation screen to appear.
+
+![Authorisation screen](https://github.com/liamwelton/BBS3-leaguesheet/blob/main/Images/Setup/setup-step5.png?raw=true)
 
 This will now enable people to submit new teams to your sheet using the form and automatically add their teams/rosters to the sheet.
