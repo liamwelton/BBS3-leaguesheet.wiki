@@ -117,10 +117,17 @@ If you wish to Retire players, you are able to do so by changing their Status on
 You may select a Star Player that will join your team from the dropdowns available. All their stats and skills will be displayed accordingly, and your CTV will be updated. (NOTE: you can only take 2 Star Players. Three columns have been added due to the fact that some Star Players are actually two distinct players in a package, so 3 rows have been added to accommodate this).
 
 # Modifying Team Goods
-The Team Goods and Inducements tables allow you to record permanent and temporary advancements you have made to your team. Simply fill out the tables based on choices you have made. The total Current Team Value will be updated based on your entries.
+This table keeps a record of the **Team Goods** coaches have permanently purchased for their team. You may select a quantity for each of the following and have it automatically added to your **Team Value (TV)**:
+* Rerolls
+* Assistant Coaches
+* Cheerleaders
+* Apothecary (if your team is able to take an Apothecary)
 
 # Adding Inducements
-Stuff about inducements
+This table allows you to select **Inducements** for a given game and have it added to your **Team Value (TV)**. You are able to set the amounts of each  **Inducement** you want up to the permitted maximum.
+
+# Calculating Team Value
+The total **Team Value (TV)** is recorded at the bottom of the sheet. There is a space for Misc TV additions, in case you need to add any (redrafted player bonuses are a good example).
 
 # Adjusting the Treasury
-The amount of GP you have at your disposal. This value is manually entered. (Note: eventually, I would like to find a way to make this automatic based on the Inducements per game etc, but right now the logistics of this are too complex).
+This is the amount of GP you have at your disposal. This value needs to be **manually updated**. This sheet is a record of the _current state_ of your team rather than the _historical state_, and therefore it cannot contain the information about all expenditure.
