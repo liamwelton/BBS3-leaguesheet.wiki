@@ -60,6 +60,12 @@ You can select one of the following options for each of the Advancements:
 ## Player Redraft Cost
 This table will display how much it would cost you to redraft this player based on how many seasons they have participated in.
 
+## Removing Players
+If you wish to Retire players, you are able to do so by changing their Status on the sheet. However, if you which to remove a player entirely, select and clear the following columns on the sheet:
+* 1 
+* 2
+* 3
+
 # Adding Star Players
 You may select a Star Player that will join your team from the dropdowns available. All their stats and skills will be displayed accordingly, and your CTV will be updated. (NOTE: you can only take 2 Star Players. Three columns have been added due to the fact that some Star Players are actually two distinct players in a package, so 3 rows have been added to accommodate this).
 
