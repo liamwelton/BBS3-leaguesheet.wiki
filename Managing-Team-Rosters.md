@@ -25,12 +25,17 @@ Individual players' status and advancement can be modified within the Team Roste
   * **Temporarily Retired:** the player is temporarily retired and may return, but is not contributing towards the **Current Team Value (CTV)**.
   * **Dead:** pretty self-explanatory.
   * **Journeyman:** this player is a Journeyman, and automatically gains the **Loner (4+) Trait**. 
-* ⚙️ Max Hires: how many of this positional you can have on your team.
-* ⚙️ Hire Cost: the base cost of hiring this positional.
-* ⚙️ Stats and skills: the stats and skills of this positional.
-* ⚙️ TV (Team Value) Cost: the maximum theoretical value of the player, once all advancements have been factored in.
-* ⚙️ Advancement categories: what skills the player has access to.
-* ⚙️ CTV (Current Team Value) Cost: how much this player is currently contributing to your TV, factoring in deaths, games missed, retirement etc.
+* **⚙️ Max:** how many of this **Positional** you can/do have on your team.
+* **⚙️ Keywords:** the **Keywords **associated with this player.
+* **⚙️ MA:** the player's **Movement Allowance**.
+* **⚙️ ST:** the player's **Strength**.
+* **⚙️ AG:** the player's **Agility**.
+* **⚙️ PA:** the player's **Passing**.
+* **⚙️ AV:** the player's **Armour Value**.
+* **⚙️ Hatred Of...:** the **Keywords **the player has **Hatred **of.
+* **⚙️ Hire Cost:** the base cost of hiring this player.
+* **⚙️ TV Cost:** the maximum theoretical value of the player, once all advancements have been factored in.
+* **⚙️ CTV Cost:** how much this player is currently contributing to your **Current Team Value CTV**, factoring in deaths, games missed, retirement etc.
 
 ## Advancing players
 SPP stuff etc etc 
