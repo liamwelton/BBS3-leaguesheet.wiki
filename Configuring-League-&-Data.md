@@ -24,4 +24,9 @@ This tab contains data about the star players. It is possible to add and amend s
 This tab contains data about the skills available to players, as well as the associated advancement costs. It is possible to add and amend skills from this tab. (Note: if adding data, be sure to add it to the MIDDLE of the table, to prevent queries of this tab breaking).
 
 # Inducements Data
+fill this in
+
+# Calc Sheets
+There is a single Calc Sheet at present - Calc: Table. This is used to determine the rankings of the League Table. You should never need to modify this table, and it is recommended you leave the tab hidden and protected.
+
 
