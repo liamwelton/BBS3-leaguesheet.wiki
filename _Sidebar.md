@@ -21,6 +21,7 @@
 * [League setup](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Configuring-League-&-Data#league-setup)
 * [Modifying Data](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Configuring-League-&-Data#modifying-data)
 * [Calc Sheets](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Configuring-League-&-Data#calc-sheets)
+* [Modifying the Team Submission form](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Configuring-League-&-Data#modifying-the-team-submission-form)
 
 ### Known Issues
 * [Known Issues](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Known-Issues)
