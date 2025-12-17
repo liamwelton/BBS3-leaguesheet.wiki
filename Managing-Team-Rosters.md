@@ -16,7 +16,7 @@ All of the management of individual Teams takes place on their dedicated **Team 
 Individual players' status and advancement can be modified within the Team Roster. The following sections detail the specifics of how to manage these.
 
 **Properties (✏️ manually filled ⚙️ auto-filled)**
-* **⚙️ #:** the number of the player.
+* **⚙️ \#:** the number of the player.
 * **✏️ Player Name:** what the player is called.
 * **✏️ Position:** what type of **Positional **the player is.
 * **✏️ Status:** the current status of a player:
@@ -99,7 +99,7 @@ You are able to record **Injuries **the player has sustained and any **Hatreds *
 This section display how much it would cost you to redraft this player based on how many seasons they have participated in and their current **TV**.
 
 **Properties (✏️ manually filled ⚙️ auto-filled)**
-* **✏️ # Seasons:** how many seasons they have played for your team.
+* **✏️ \# Seasons:** how many seasons they have played for your team.
 * **⚙️ Cost:** how much it would cost to redraft this player.
 
 ## Removing Players
@@ -111,7 +111,7 @@ If you wish to Retire players, you are able to do so by changing their Status on
 * Additional Skills
 * Niggles + All Injuries
 * Hatreds Gained
-* # Seasons
+* \# Seasons
 
 # Adding Star Players
 You may select a Star Player that will join your team from the dropdowns available. All their stats and skills will be displayed accordingly, and your CTV will be updated. (NOTE: you can only take 2 Star Players. Three columns have been added due to the fact that some Star Players are actually two distinct players in a package, so 3 rows have been added to accommodate this).
