@@ -43,6 +43,7 @@ Players advance through **SPP (Star Player Points)**, which allows them to take 
 *SPP Gained is a record of actions that players have done and their total/unspent SPP (✏️manually filled ⚙️auto-filled)**
 * **✏️ CMP:** how many **Passes** this player has completed.
 * **✏️ INT:** how many **Intercepts** this player has managed to achieve.
+* **✏️ SLD:** how many **Successful Landings** this player has managed to achieve.
 * **✏️ CAS:** how many **Casualties** this player has inflicted.
 * **✏️ TD:** how many **Touchdowns **this player has scored.
 * **✏️ MVP:** how many times this player has won **MVP (Most valuable Player)**.
@@ -92,7 +93,7 @@ You are able to record **Injuries **the player has sustained and any **Hatreds *
 * **✏️ Neck:** how many *Neck Injuries** the player has sustained (reduces their **Agility** by -1 for each).
 * **✏️ Arm:** how many *Broken Arms** the player has sustained (reduces their **Passing** by -1 for each).
 * **✏️ Head:** how many *Head Injuries** the player has sustained (reduces their **Armour Value** by -1 for each).
-* **✏️ Hatreds:** how many *Hatreds** the player has gained as the result of **Casualties**. This is a multiple select dropdown list, allowing you to pick multiple **Keywords**.
+* **✏️ Hatreds Gained:** how many *Hatreds** the player has gained as the result of **Casualties**. This is a multiple select dropdown list, allowing you to pick multiple **Keywords**.
 
 ## Player Redraft Cost
 This section display how much it would cost you to redraft this player based on how many seasons they have participated in and their current **TV**.
@@ -103,9 +104,14 @@ This section display how much it would cost you to redraft this player based on 
 
 ## Removing Players
 If you wish to Retire players, you are able to do so by changing their Status on the sheet. However, if you which to remove a player entirely, select and clear the following columns on the sheet:
-* 1 
-* 2
-* 3
+* Player Name
+* Position
+* SPP Gained (CMP, INT, SLD, CAS, TD, MVP, PTN)
+* Advancements 1-6
+* Additional Skills
+* Niggles + All Injuries
+* Hatreds Gained
+* # Seasons
 
 # Adding Star Players
 You may select a Star Player that will join your team from the dropdowns available. All their stats and skills will be displayed accordingly, and your CTV will be updated. (NOTE: you can only take 2 Star Players. Three columns have been added due to the fact that some Star Players are actually two distinct players in a package, so 3 rows have been added to accommodate this).
