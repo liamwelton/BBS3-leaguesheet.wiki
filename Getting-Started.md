@@ -12,7 +12,7 @@ Next, go to *File > Make a copy*. You will be prompted to confirm where you want
 
 ## Making your sheet accessible to others
 
-In order to allow others to edit your sheet, you need to update the sharing settings. 
+In order to allow others to add teams and edit teams on your sheet, you need to update the sharing settings. 
 
 Go to Sharing > something something.
 
@@ -20,7 +20,7 @@ From this point onwards you are able to start using the sheet.
 
 # Setting up the form
 
-Adding new players & their teams to the league can be a slightly fiddly process. To make this easier, a separate form is available to allow players to submit new teams. 
+Adding new players & their teams to the league can be a slightly fiddly process. To make this easier, a separate form is available to allow players to submit new teams. **This is an optional step, but highly recommended.**
 
 In order to get this working, you need to enable a Trigger each time the form is submitted. 
 
