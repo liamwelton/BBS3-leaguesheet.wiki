@@ -1,11 +1,22 @@
 # Submitting a Match Result
-1. Click on the Match Results tab.
-2. Determine which team was considered to be playing Home and which one was considered to be Away.
-3. Fill in the Fan Factor in the central column. This is the Combined attendance rather than each team’s individual contribution.
-4. Fill in the following information for both the Home and Away teams into each of the corresponding columns:
-   1. Team (selected from the dropdown)
-   2. Inducements (optional, but useful for keeping track)
-   3. Touchdowns scored
-   4. Casualties inflicted
-   5. Player awarded MVP
-5. The Winnings and League Points awarded will be automatically calculated based on the results entered.
+The **🏆 Match Results** sheet contains all the results for Matches within your League. Each time a match is played, you need to enter the results for both the Home and Away team.
+
+**Find the first empty row within the sheet and enter the following for each team (✏️ manually filled ⚙️ auto-filled)**
+* **✏️ Fan Factor:** the **Fan Factor** for this Team during the match.
+* **✏️ Team:** the Team that was playing.
+* **✏️ TD:** the number of **Touchdowns ** scored by the Team.
+* **✏️ CAS:** the number of **Casualties** inflicted by the Team.
+* **✏️ Stalled:** whether or not the Team **Stalled **during the match.
+* **⚙️ Result:** whether or not the Team won, lost, or drew the match.
+* **✏️ MVP:** who was considered the **Most Valuable Player** for the team during this match (note: this is an open text field in case the player ceases to play for the team in future).
+* **⚙️ Winnings:** how much **GP** the team earned for the match.
+* **⚙️ League Points:** how many **League Points** the team earned for the match.
+
+## Clearing a Match Result
+In order to clear a match result, select and delete the entries in the following columns for both the Home and Away Team:
+* Fan Factor
+* Team
+* TD
+* CAS
+* Stalled
+* MVP
