@@ -1,9 +1,12 @@
+# Team Rosters
 All of the management of your team takes place on your individual Team Roster tab. This will be a duplicated version of the Team Roster (Copy Me!) tab.
 
-### Player Management
+Details of individual bits at top of sheet.
+
+# Player Management
 Individual players' status and advancement can be modified within the Team Roster. The following sections detail the specifics of how to manage these.
 
-Roster Table (✏️manually filled ⚙️auto-filled)
+## Roster Table (✏️manually filled ⚙️auto-filled)
 ✏️ Player Name: what your player is called
 ✏️ Position: what positional the player is.(Note: Journeymen linemen are identical to regular linemen aside from having Loner 4+. Use this for tracking Journeymen taken during the inducements sequence of match setup). 
 ✏️ Status: the current status of a player. Any status other than Active will result in the player not contributing to the Team Value.
@@ -14,7 +17,29 @@ Roster Table (✏️manually filled ⚙️auto-filled)
 ⚙️ Advancement categories: what skills the player has access to.
 ⚙️ CTV (Current Team Value) Cost: how much this player is currently contributing to your TV, factoring in deaths, games missed, retirement etc.
 
-### Star Players
+## Advancement Choices
+These 6 fields allow you to pick advancements. Selecting these will affect your player’s Team Value contribution and Unspent SPP.
+
+You can select one of the following options for each of the Advancements:
+Random/Chosen Primary: pick a random or chosen primary skill. The skill must then be selected in the Advancement Results.
+Random/Chosen Secondary: pick a random or chosen secondary skill. The skill must then be selected in the Advancement Results.
+Stat Improvement: pick a random or chosen primary skill. The stat increase will then be automatically recorded in the Advancement Results.
+
+### Advancement Choices (✏️manually filled ⚙️auto-filled)
+✏️ Additional Skills: the skills the player has gained through Advancements. You can select multiple skills. (Note: this does NOT limit what skills you assign based on the player, cross-reference the rules to determine if a skill is available to your player or not).
+⚙️ Stat increases: how much each of your player’s stats has been increased by.
+
+## Injuries Sustained
+These 6 fields allow you to pick advancements. Selecting these will affect your player’s Team Value contribution and Unspent SPP.
+
+You can select one of the following options for each of the Advancements:
+Niggles: how many Niggling Injuries your player has sustained. 
+Stat Reductions: how much each of your player’s stats has been reduced by due to Injuries Sustained.
+
+## Redraft Costs
+This table will display how much it would cost you to redraft this player based on how many seasons they have participated in.
+
+# Star Players
 You may select a Star Player that will join your team from the dropdowns available. All their stats and skills will be displayed accordingly, and your CTV will be updated. (NOTE: you can only take 2 Star Players. Three columns have been added due to the fact that some Star Players are actually two distinct players in a package, so 3 rows have been added to accommodate this).
 
 SPP (Star Player Points) Gained (✏️manually filled ⚙️auto-filled)
@@ -27,30 +52,11 @@ SPP (Star Player Points) Gained (✏️manually filled ⚙️auto-filled)
 ⚙️ Total SPP: the lifetime amount of SPP gained for this player.
 ⚙️ Unspent SPP: how much SPP this player has left to spend, based on advancements taken.
 
-### Advancement Choices
-These 6 fields allow you to pick advancements. Selecting these will affect your player’s Team Value contribution and Unspent SPP.
-
-You can select one of the following options for each of the Advancements:
-Random/Chosen Primary: pick a random or chosen primary skill. The skill must then be selected in the Advancement Results.
-Random/Chosen Secondary: pick a random or chosen secondary skill. The skill must then be selected in the Advancement Results.
-Stat Improvement: pick a random or chosen primary skill. The stat increase will then be automatically recorded in the Advancement Results.
-
-### Advancement Choices (✏️manually filled ⚙️auto-filled)
-✏️ Additional Skills: the skills the player has gained through Advancements. You can select multiple skills. (Note: this does NOT limit what skills you assign based on the player, cross-reference the rules to determine if a skill is available to your player or not).
-⚙️ Stat increases: how much each of your player’s stats has been increased by.
-
-### Injuries Sustained
-These 6 fields allow you to pick advancements. Selecting these will affect your player’s Team Value contribution and Unspent SPP.
-
-You can select one of the following options for each of the Advancements:
-Niggles: how many Niggling Injuries your player has sustained. 
-Stat Reductions: how much each of your player’s stats has been reduced by due to Injuries Sustained.
-
-### Redraft Costs
-This table will display how much it would cost you to redraft this player based on how many seasons they have participated in.
-
-### Team Goods & Inducements
+# Team Goods
 The Team Goods and Inducements tables allow you to record permanent and temporary advancements you have made to your team. Simply fill out the tables based on choices you have made. The total Current Team Value will be updated based on your entries.
 
-### Treasury
+# Inducements
+Stuff about inducements
+
+# Treasury
 The amount of GP you have at your disposal. This value is manually entered. (Note: eventually, I would like to find a way to make this automatic based on the Inducements per game etc, but right now the logistics of this are too complex).
