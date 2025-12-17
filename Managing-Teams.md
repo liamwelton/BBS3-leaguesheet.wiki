@@ -9,7 +9,7 @@ write content
 ## Adding Teams manually
 In order to add a Team directly to the **🤼 Team List**, click on the associated tab and enter data into the first empty row.
 
-### Properties (✏️manually filled ⚙️auto-filled)
+**Properties (✏️manually filled ⚙️auto-filled)**
 1. Click on the **🤼 Team List** tab.
 2. Enter the team name of the team into the **Name** column.
 3. Select of of the available Team Types in the **Team** column.
