@@ -14,7 +14,9 @@ Next, go to *File > Make a copy*. You will be prompted to confirm where you want
 
 In order to allow others to add teams and edit teams on your sheet, you need to update the sharing settings. 
 
-Go to Sharing > something something.
+Click the _Share_ button at the top-right of the spreadsheet. You can now either add specific people to the sheet, or just open the sheet to _General access_. In order to use the sheet, people will need _Editor_ access.
+
+![Setting General Access to anyone with the link will allow anyone to edit the sheet](https://github.com/liamwelton/BBS3-leaguesheet/blob/main/Images/Setup/setup-step2.png?raw=true)
 
 From this point onwards you are able to start using the sheet.
 
