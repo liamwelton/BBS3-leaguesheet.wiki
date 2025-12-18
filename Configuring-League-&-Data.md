@@ -94,7 +94,25 @@ This tab contains data about the star players available for teams to hire.
 * **Hatreds:** the **Hatreds **of this Star Player.
 
 ## Skills & Traits
-This tab contains data about the skills available to players, as well as the associated advancement costs. It is possible to add and amend skills from this tab. (Note: if adding data, be sure to add it to the MIDDLE of the table, to prevent queries of this tab breaking).
+This tab contains data about the skills available to players, as well as the associated advancement costs.
+
+**Skills**
+* **Name:** the name of the Skill.
+* **Category:** which Category (**A**gility, **D**evious, **G**eneral, **M**utation, **P**assing, or **S**trength) this Skill belongs to.
+* **Elite:** whether or not this is considered an Elite Skill (Elite Skills increase a player's **TV** by more).
+
+**Skill_Options**
+* **Random Primary:** the **TV** increase and SPP costs (escalating 1-6) for selecting this Advancement type.
+* **Chosen Primary:** the **TV**increase and SPP costs (escalating 1-6) for selecting this Advancement type.
+* **Chosen Secondary:** the **TV**increase and SPP costs (escalating 1-6) for selecting this Advancement type.
+* **Improve AV:** the **TV**increase and SPP costs (escalating 1-6) for selecting this Advancement type.
+* **Improve MA:** the **TV**increase and SPP costs (escalating 1-6) for selecting this Advancement type.
+* **Improve PA:** the **TV**increase and SPP costs (escalating 1-6) for selecting this Advancement type.
+* **Improve AG:** the **TV**increase and SPP costs (escalating 1-6) for selecting this Advancement type.
+* **Improve ST:** the **TV**increase and SPP costs (escalating 1-6) for selecting this Advancement type.
+* **Elite Bonus:** how much more an Elite Skill increases **TV**by.
+
+**Hatreds** is a list of valid **keywords** players can select as **Hatreds**.
 
 ## Inducements
 fill this in
