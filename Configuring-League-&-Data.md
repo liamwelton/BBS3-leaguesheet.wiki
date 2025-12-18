@@ -1,6 +1,16 @@
 # Spreadsheet structure
-hidden tabs, data types, calc sheet etc
-hidden cells on roster and team sheets
+The spreadsheet only has a few visible sheets, but there are several hidden ones which store data or calculate results. Most people will never need to touch these, but if you would like to customise your league or put variant rules in place, details on how to change these values are detailed below.
+
+## Hidden sheets
+To find the hidden sheets, click the burger menu in the bottom left corner of the page next to the tabs. The hidden sheets will be greyed out.
+
+It is advised that you hide these sheets again once you have finished editing them.
+
+## Team Roster template 
+Team Rosters are all duplicates of this sheet. It is not recommended you edit this sheet, unless you are sure you know what you're doing.
+
+## Hidden cells in visible sheets
+You will notice several sheets have hidden rows or columns. These contain messy aggregate data used for the visible information, such as populating dropdown lists with the correct options. It is recommended that these are left hidden.
 
 # League Setup
 This tab contains a series of tables that allow you to set the values of league points and tiebreak scores that helps determine the ranking of the league.
