@@ -41,14 +41,14 @@ There are 6 hidden sheets that contain data relevant to the rules of Blood Bowl.
 If new Teams or rule changes occur in the middle of your league, you may need to edit this data if you want to play with the most recent rules.
 
 ## General
-This contains rule data related to several aspects of the game:
+This sheet contains rule data related to several aspects of the game:
 * **Team_Goods** lists the cost of **Team Goods** that can be purchased for teams.
 * **SPP** details the **Star Player Points (SPP)** awarded for various activities.
 * **Leagues** contains all the **Leagues** teams are able to play for.
 * **Misc** contains other general rules.
 
 ## Teams
-This tab contains data related to the Team Types in Blood Bowl and their various rules.
+This sheet contains data related to the Team Types in Blood Bowl and their various rules.
 * **Name:** the name of the Team Type.
 * **Tier:** the offical Tier of this Team.
 * **Reroll Costs:** how much **GP **it costs this team to purchase rerolls.
@@ -60,7 +60,7 @@ This tab contains data related to the Team Types in Blood Bowl and their various
 * **Special Rules:** the Special Rules this team has associated with it.
 
 ## Positionals
-This tab contains data about the Positionals of each team.
+This sheet contains data about the Positionals of each team.
 * **Position Name:** the name of the Positional.
 * **Team:** the Team Type this Positional plays for.
 * **Max:** the maximum number of this Positional a team can have.
@@ -78,7 +78,7 @@ This tab contains data about the Positionals of each team.
 * **TV Cost Multiplier:** how much to multiply this player's **Team Value (TV)** contribution by (this is used for teams with the Low Cost Lineman Special Rule).
 
 ## Star Players
-This tab contains data about the star players available for teams to hire.
+This sheet contains data about the star players available for teams to hire.
 * **Name:** the name of the Star Player.
 * **Leagues:** the Leagues this Star player will play for (determines which teams can take this Star Player).
 * **Keywords:** the **Keywords **associated with this Star Player.
@@ -94,7 +94,7 @@ This tab contains data about the star players available for teams to hire.
 * **Hatreds:** the **Hatreds **of this Star Player.
 
 ## Skills & Traits
-This tab contains data about the skills available to players, as well as the associated advancement costs.
+This sheet contains data about the skills available to players, as well as the associated advancement costs.
 
 **Skills**
 * **Name:** the name of the Skill.
@@ -115,7 +115,14 @@ This tab contains data about the skills available to players, as well as the ass
 **Hatreds** is a list of valid **keywords** players can select as **Hatreds**.
 
 ## Inducements
-fill this in
+This sheet contains the **Inducements** teams can purchase.
+* **Name:** the name of the **Inducement**.
+* **Leagues:** which Leagues a team can be playing for and be able to take this **Inducement**.
+* **Max:** the maximum number of this **Inducement** a team can take.
+* **Additional:** how many additional instance of this **Inducement** a team with matching Special Rules can take.
+* **Cost:** how much **GP** (x1,000) this **Inducement** costs.
+* **Discounted Cost:** how much **GP** (x1,000) this **Inducement** costs a team with matching Special Rules can take.
+* **Teams With Special Rules:** which Teams have Special Rules which mean they will get the Discounted Cost/Additional purchase options of this *Inducement**.
 
 # Calc Sheet
 The Calc: Table sheet is used to determine the rankings of the League Table. You should never need to modify this table, and it is recommended you leave the tab hidden and protected.
