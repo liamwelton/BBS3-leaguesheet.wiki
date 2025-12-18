@@ -60,7 +60,22 @@ This tab contains data related to the Team Types in Blood Bowl and their various
 * **Special Rules:** the Special Rules this team has associated with it.
 
 ## Positionals
-This tab contains data about the positionals of each team. It is possible to add and amend positionals from this tab. (Note: if adding data, be sure to add it to the MIDDLE of the table, to prevent queries of this tab breaking).
+This tab contains data about the Positionals of each team.
+* **Position Name:** the name of the Positional.
+* **Team:** the Team Type this Positional plays for.
+* **Max:** the maximum number of this Positional a team can have.
+* **Cost:** how much **GP** (x1,000) this Positional costs to hire.
+* **MA:** the **Movement Allowance** of this Positional.
+* **ST:** the **Strength** of this Positional.
+* **AG:** the **Agility** of this Positional.
+* **PA:** the **Passing** of this Positional.
+* **AV:** the **Armour Value** of this Positional.
+* **Skills:** the Skills possessed by this Positional.
+* **Hatreds:** the **Hatreds **of this Positional.
+* **Primary:** the **Primary Skills** this Positional has access to through Advancements.
+* **Secondary:** the **Secondary Skills** this Positional has access to through Advancements.
+* **Keywords:** the **Keywords** this Positional has.
+* **TV Cost Multiplier:** how much to multiply this player's **Team Value (TV)** contribution by (this is used for teams with the Low Cost Lineman Special Rule).
 
 ## Star Players
 This tab contains data about the star players. It is possible to add and amend star players from this tab. (Note: if adding data, be sure to add it to the MIDDLE of the table, to prevent queries of this tab breaking).
