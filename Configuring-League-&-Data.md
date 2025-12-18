@@ -128,6 +128,12 @@ This sheet contains the **Inducements** teams can purchase.
 The Calc: Table sheet is used to determine the rankings of the League Table. You should never need to modify this table, and it is recommended you leave the tab hidden and protected.
 
 # Modifying the Team Submission form
-If you wish to modify the Team Submission form, yada yada yada.
+Modifying the Team Submission form is not recommended, but details on how to do so are below.
+
+## Viewing the Form Responses
+The Form Responses are a hidden sheet and can be revealed like all the others. This simply contains a record of the answers to the form submissions.
+
+## Editing the form.
+In order to make changes to the form, go to _Tools > Manage Form > Edit Form_. From here you can make changes to the form. **Warning:** changing the names of any Teams or Leagues on the form may result in the spreadsheet from functioning properly. Names of both must be consistent across the form and spreadsheet.
 
 
