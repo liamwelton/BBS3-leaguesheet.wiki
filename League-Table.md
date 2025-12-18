@@ -1,5 +1,5 @@
 # 🏆 League Table
-This sheet has a ranked list of all the Teams competing in your league, based on the **🏆 Match Results**. There is no editable information on this sheet, only information about the aggregate results of games.
+This sheet has a ranked list of all the Teams competing in your league, based on the **🏆 Match Results.** There is no editable information on this sheet, only information about the aggregate results of games.
 
 **Properties**
 * **Rank:** where in the league the team ranks.
