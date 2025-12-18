@@ -18,7 +18,9 @@ This tab contains a series of tables that allow you to set the values of league 
 All properties should be reasonably self-explanatory, but if in any doubt just leave them alone.
 
 # Modifying Data
-info about data in this sheet etc
+There are 6 hidden sheets that contain data relevant to the rules of Blood Bowl. These do **not** explain how to play the game, but instead determine how you can build your Team Roster.
+
+If new Teams or rule changes occur in the middle of your league, you may need to edit this data if you want to play with the most recent rules.
 
 ## General
 This contains rule data related to:
