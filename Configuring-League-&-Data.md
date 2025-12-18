@@ -78,7 +78,20 @@ This tab contains data about the Positionals of each team.
 * **TV Cost Multiplier:** how much to multiply this player's **Team Value (TV)** contribution by (this is used for teams with the Low Cost Lineman Special Rule).
 
 ## Star Players
-This tab contains data about the star players. It is possible to add and amend star players from this tab. (Note: if adding data, be sure to add it to the MIDDLE of the table, to prevent queries of this tab breaking).
+This tab contains data about the star players available for teams to hire.
+* **Name:** the name of the Star Player.
+* **Leagues:** the Leagues this Star player will play for (determines which teams can take this Star Player).
+* **Keywords:** the **Keywords **associated with this Star Player.
+* **Max:** the maximum number of this Star Player a team can hire.
+* **Megastar:** whether or not this Star Player is considered a Megastar (not currently used by the sheet, but stored here for reference).
+* **Cost:** how much **GP** (x1,000) this Star Player costs to hire.
+* **MA:** the **Movement Allowance** of this Star Player.
+* **ST:** the **Strength** of this Star Player.
+* **AG:** the **Agility** of this Star Player.
+* **PA:** the **Passing** of this Star Player.
+* **AV:** the **Armour Value** of this Star Player.
+* **Skills:** the Skills possessed by this Star Player.
+* **Hatreds:** the **Hatreds **of this Star Player.
 
 ## Skills & Traits
 This tab contains data about the skills available to players, as well as the associated advancement costs. It is possible to add and amend skills from this tab. (Note: if adding data, be sure to add it to the MIDDLE of the table, to prevent queries of this tab breaking).
