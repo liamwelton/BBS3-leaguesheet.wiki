@@ -42,8 +42,8 @@ This tab contains data about the skills available to players, as well as the ass
 ## Inducements
 fill this in
 
-# Calc Sheets
-There is a single Calc Sheet at present - Calc: Table. This is used to determine the rankings of the League Table. You should never need to modify this table, and it is recommended you leave the tab hidden and protected.
+# Calc Sheet
+The Calc: Table sheet is used to determine the rankings of the League Table. You should never need to modify this table, and it is recommended you leave the tab hidden and protected.
 
 # Modifying the Team Submission form
 If you wish to modify the Team Submission form, yada yada yada.
