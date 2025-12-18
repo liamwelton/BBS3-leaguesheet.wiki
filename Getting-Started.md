@@ -18,7 +18,7 @@ Click the _Share_ button at the top-right of the spreadsheet. You can now either
 
 ![Setting General Access to anyone with the link will allow anyone to edit the sheet](https://github.com/liamwelton/BBS3-leaguesheet/blob/main/Images/Setup/setup-step2.png?raw=true)
 
-From this point onwards you are able to start using the sheet.
+From this point onwards you are able to start using the sheet by using the _Share > Copy Link_ option at the top of the sheet.
 
 # Setting up the form
 
@@ -42,4 +42,4 @@ Once you hit save, you need to authorize the script. Because this is an unverifi
 
 ![Authorisation screen](https://github.com/liamwelton/BBS3-leaguesheet/blob/main/Images/Setup/setup-step5.png?raw=true)
 
-This will now enable people to submit new teams to your sheet using the form and automatically add their teams/rosters to the sheet.
+This will now enable people to submit new teams to your sheet using the form and automatically add their teams/rosters to the sheet. You can get a link to the form to share with people by going to _Tools > Manage Form > Go to live form_.
