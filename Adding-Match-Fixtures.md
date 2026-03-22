@@ -1,9 +1,10 @@
 # Submitting a Match Result
-The **🏆 Match Results** sheet contains all the results for Matches within your League. Each time a match is played, you need to enter the results for both the Home and Away team.
+The **🆚 Match Fixtures** sheet contains all the **Sheduled**, **Played**, and **Cancelled** Matches within your League. The status of any **Fixtures** should be added to this sheet and kept up to date to ensure the ** 🏆League Table** and individual **Team Roster Treasuries** remain up to date.
 
-**Find the first empty row within the sheet and enter the following for each team (✏️ manually filled ⚙️ auto-filled)**
-* **✏️ Fan Factor:** the **Fan Factor** for this Team during the match.
+**Find the row within the sheet with the **Available** status, change it to the appropriate status, then enter the following for each team (✏️ manually filled ⚙️ auto-filled)**
 * **✏️ Team:** the Team that was playing.
+* **⚙️ Petty Cash:** the amount of *Petty Cash** this Team will have for this match-up (Note: requires both Team's Rosters to be up to date to give an accurate value).
+* **✏️ Fan Factor:** the **Fan Factor** for this Team during the match.
 * **✏️ TD:** the number of **Touchdowns ** scored by the Team.
 * **✏️ CAS:** the number of **Casualties** inflicted by the Team.
 * **✏️ Stalled:** whether or not the Team **Stalled **during the match.
@@ -14,8 +15,8 @@ The **🏆 Match Results** sheet contains all the results for Matches within you
 
 ## Clearing a Match Result
 In order to clear a match result, select and delete the entries in the following columns for both the Home and Away Team:
-* Fan Factor
 * Team
+* Fan Factor
 * TD
 * CAS
 * Stalled
