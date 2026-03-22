@@ -3,11 +3,11 @@ All of the management of individual Teams takes place on their dedicated **Team 
 
 **At the top of the sheet are some general properties of the team (✏️manually filled ⚙️auto-filled)**
 * **✏️ Name:** the Team from the **🤼 Team List** this **Team Roster** relates to.
-* **⚙️ Team:** the Team Type of this Team.
-* **⚙️ Coach:** the name of this team's Coach.
+* **✏️ Roster Type:** the Roster Type of this Team.
+* **✏️ Coach:** the name of this team's Coach.
 * **⚙️ Tier:** the official Tier of this Team Type.
-* **⚙️ Redrafted:** whether or not this Team has been Redrafted.
-* **⚙️ League:** the League this Team plays for (this determines access to specific rules, **Inducements**, and **Star players**).
+* **✏️ Redrafted:** whether or not this Team has been Redrafted.
+* **✏️ League:** the League this Team plays for (this determines access to specific rules, **Inducements**, and **Star players**).
 * **⚙️ Special Rules:** any Special Rules associated with this Team Type (this determines access to specific rules and **Inducements**).
 * **✏️ Captain:** which Player is the Captain for this team (note: requires at least 1 Player name to be entered to select, and only available to a small subset of Team Types).
 * **✏️ Dedicated Fans:** how many Dedicated Fans this Team has.
@@ -32,6 +32,7 @@ Individual players' status and advancement can be modified within the Team Roste
 * **⚙️ AG:** the player's **Agility**.
 * **⚙️ PA:** the player's **Passing**.
 * **⚙️ AV:** the player's **Armour Value**.
+* **⚙️ Skills:** the **Skills** the player has.
 * **⚙️ Hatred Of...:** the **Keywords **the player has **Hatred **of.
 * **⚙️ Hire Cost:** the base cost of hiring this player.
 * **⚙️ TV Cost:** the maximum theoretical value of the player, once all advancements have been factored in.
@@ -116,6 +117,11 @@ If you wish to Retire players, you are able to do so by changing their Status on
 # Adding Star Players
 You may select a Star Player that will join your team from the dropdowns available. All their stats and skills will be displayed accordingly, and your CTV will be updated. (NOTE: you can only take 2 Star Players. Three columns have been added due to the fact that some Star Players are actually two distinct players in a package, so 3 rows have been added to accommodate this).
 
+# Adding Mercenaries
+You may temporarily add Mercenaries to your team from the dropdowns available. All their base stats and skills will be displayed accordingly, and yout CTTV will be updated.
+
+If you are playing with the **Death Zone rules**, you will be able to select additional mercenary types. You are able to modify Mercenaries stats and skills using the provided blocks.
+
 # Modifying Team Goods
 This table keeps a record of the **Team Goods** coaches have permanently purchased for their team. You may select a quantity for each of the following and have it automatically added to your **Team Value (TV)**:
 * Rerolls
@@ -129,5 +135,7 @@ This table allows you to select **Inducements** for a given game and have it add
 # Calculating Team Value
 The total **Team Value (TV)** is recorded at the bottom of the sheet. There is a space for Misc TV additions, in case you need to add any (redrafted player bonuses are a good example).
 
-# Adjusting the Treasury
-This is the amount of GP you have at your disposal. This value needs to be **manually updated**. This sheet is a record of the _current state_ of your team rather than the _historical state_, and therefore it cannot contain the information about all expenditure.
+# Managing your Treasury
+Managing your Treasury involves keeping a record of your **Drafting & Season Expenses**. the table allows your to enter what you have spent. You should record these as *negative numbers*. This is then balanced against your **Drafting Budget & League Winnings**, which are automatically generated when you record Matches in the **🆚 Match Fixtures** sheet.
+
+NOTE: You should *not* record any earnings in the **Drafting Budget & League Winnings** table. Instead, record them in the **Drafting & Season Expenses** table as a *positive number*.
