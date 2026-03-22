@@ -124,8 +124,15 @@ This sheet contains the **Inducements** teams can purchase.
 * **Cost:** how much **GP** (x1,000) this **Inducement** costs.
 * **Discounted Cost:** how much **GP** (x1,000) this **Inducement** costs a team with matching Special Rules can take.
 * **Teams With Special Rules:** which Teams have Special Rules which mean they will get the Discounted Cost/Additional purchase options of this *Inducement**.
+* **Ruleset:** which Ruleset the **inducement** is valid for.
+
+## Mercenaries
+This sheet contains the additional **Mercenaries** available when playing with the **Deathzone** rules in play. There settings and values appear much the same as they do for **Positionals**, so they won't be detailed here.
+
+## Sponsors
+This sheet contains **Sponsors** available, if your League includes this as a rule.
+* **Name:** the name of the **Sponsor**.
+* **Leagues:** which Leagues a team can be playing for and be able to take this **Sponsor**.
 
 # Calc Sheet
 The Calc: Table sheet is used to determine the rankings of the League Table. You should never need to modify this table, and it is recommended you leave the tab hidden and protected.
-
-
