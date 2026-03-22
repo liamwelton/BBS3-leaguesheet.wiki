@@ -4,7 +4,7 @@ In order to use the **Blood Bowl League Sheet**, you will need:
 * A [Google Account](https://accounts.google.com/) with access to GDrive
 
 # Copying the spreadsheet
-Open the master sheet found here: [[https://docs.google.com/spreadsheets/d/1bTZXUzhivsFwam5YYH20NaRYJH4Aa6mL9wcRlrsjs0c/edit?usp=sharing]].
+Open the master sheet found here: [[https://docs.google.com/spreadsheets/d/1SHg-AitDvNCmJBRhhUl1nZzddzzlgFo2rdai5c6NngI/edit?usp=sharing]].
 
 Next, go to *File > Make a copy*. You will be prompted to confirm where you want to copy the sheet to, as well as confirming that you are happy to copy across the associated Form and Scripts. Choose a copy location and confirm.
 
