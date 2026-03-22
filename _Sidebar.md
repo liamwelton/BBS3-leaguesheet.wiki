@@ -7,6 +7,7 @@
 * [Managing Teams](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Teams)
   * [Adding Teams](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Teams#adding-teams)
   * [Deleting Teams](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Teams#deleting-teams)
+  * [Reconnecting Roster Sheets](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Teams#reconnecting-roster-sheets)
 * [Managing Team Rosters](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters)
   * [Team Rosters](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#team-rosters)
   * [Adding Players](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#adding-players)
