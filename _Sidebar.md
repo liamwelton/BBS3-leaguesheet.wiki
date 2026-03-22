@@ -16,7 +16,7 @@
   * [Adding Inducements](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#adding-inducements)
   * [Calculating Team Value](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#calculating-team-value)
   * [Managing your Treasury](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Managing-Team-Rosters#adjusting-the-treasury)
-* [Adding Match Results](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Adding-Match-Results)
+* [Adding Match Fixtures](https://github.com/liamwelton/BBS3-leaguesheet/wiki/Adding-Match-Fixtures)
 * [League Table](https://github.com/liamwelton/BBS3-leaguesheet/wiki/League-Table)
 
 ### Configuring League & Data
