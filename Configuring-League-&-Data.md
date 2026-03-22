@@ -19,21 +19,22 @@ This tab contains a series of tables that allow you to set the values that deter
 * **Win Points:** the League Points gained for winning a game.
 * **Draw Points:** the League Points gained for drawing a game.
 * **Lose Points:** the League Points gained for losing a game.
-* **Points per TD:** the League Points for each Touchdown scored.
-* **Points per Cas:** the League Points for each Casualty inflicted.
-* **Major Win for scoring how many TDs:** how many Touchdowns a team needs to score for it to be considered a Major Win.
+* **Points per Touchdown:** the League Points for each Touchdown scored.
+* **Points per Casualty:** the League Points for each Casualty inflicted.
+* **Major Win Touchdown Threshold:** how many Touchdowns a team needs to score for it to be considered a Major Win.
 * **Bonus points for a Major Win:** how many League Points are gained for a Major Win.
-* **Points for conceding 0 TDs (clean sheet):** how many League Points are gained for not conceding any Touchdowns.
-* **Major Beating for scoring how many Casualties:** how many Casualties a team needs to inflict for it to be considered a Major Beating. 
-* **Points for a Major Beating:** how many League Points are gained for a Major Beating.
+* **Bonus points for a Clean Sheet:** how many League Points are gained for not conceding any Touchdowns.
+* **Major Beating Casualty Threshold:** how many Casualties a team needs to inflict for it to be considered a Major Beating. 
+* **Bonus Points for a Major Beating:** how many League Points are gained for a Major Beating.
 * **Bonus Winnings for Not stalling:** how much additional GP a team earns for not Stalling during a match.
 * **Tiebreak Points (all):** used to calculate tiebreaks when working out team League Rankings. This is best left alone.
-* **Tiebreak Multipliers 1-5:** used to calculate tiebreaks when working out team League Rankings. This is best left alone.
-
-**Appearance**
-* **Sparkline color - Green:** the hex colour value of the win/lose/draw ratio bars for positive results.
-* **Sparkline color - Grey:** the hex colour value of the win/lose/draw ratio bars for neutral results.
-* **Sparkline color - Red:** the hex colour value of the win/lose/draw ratio bars for negative results.
+* **Tiebreak Multipliers (all):** used to calculate tiebreaks when working out team League Rankings. This is best left alone.
+* **Team Draft Budget:** how much GP each Coach gets for drafting a new Team.
+* **Team Redraft Budget:** how much GP each Coach gets for redrafting an old Team.
+* **Allow Megastars:** should Megastars be selected as **Star Players**.
+* **Include Deathzone Rules:** should **Mercenaries** and **Inducements** from *Deathzone (2021) be included. Note: these rules are currently incompatible with *Blood Bowl 2025*, but have been included in case anybody wants to use them.
+* **Allow Giants:** allow **Giants** as **Mercenaries**.
+* **Include Sponsorship:** allow **Sponsors** in the League. Note: these rules are currently incompatible with *Blood Bowl 2025*, but have been included in case anybody wants to use them.
 
 # Modifying Data
 There are 6 hidden sheets that contain data relevant to the rules of Blood Bowl. These do **not** explain how to play the game, but instead determine how you can build your Team Roster.
